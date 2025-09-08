@@ -1,8 +1,8 @@
 "use client"
 
 import Link from "next/link";
-import { Home, ListVideo, Sparkles, Film } from "lucide-react";
-import { SidebarProvider, Sidebar, SidebarHeader, SidebarContent, SidebarMenu, SidebarMenuItem, SidebarMenuButton, SidebarInset, SidebarTrigger } from "@/components/ui/sidebar";
+import { Home, ListVideo, Sparkles, Film, Instagram, Linkedin, Github, Codepen, Mail } from "lucide-react";
+import { SidebarProvider, Sidebar, SidebarHeader, SidebarContent, SidebarMenu, SidebarMenuItem, SidebarMenuButton, SidebarInset, SidebarTrigger, SidebarFooter } from "@/components/ui/sidebar";
 import { usePathname } from "next/navigation";
 import { Button } from "./ui/button";
 
@@ -48,9 +48,28 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
             </SidebarMenuItem>
           </SidebarMenu>
         </SidebarContent>
+        <SidebarFooter>
+          <div className="flex justify-center gap-4 p-4">
+            <Link href="https://www.instagram.com/girish_lade_/" target="_blank" rel="noopener noreferrer">
+              <Instagram className="h-6 w-6 text-muted-foreground hover:text-primary transition-colors" />
+            </Link>
+            <Link href="https://www.linkedin.com/in/girish-lade-075bba201/" target="_blank" rel="noopener noreferrer">
+              <Linkedin className="h-6 w-6 text-muted-foreground hover:text-primary transition-colors" />
+            </Link>
+            <Link href="https://github.com/girishlade111" target="_blank" rel="noopener noreferrer">
+              <Github className="h-6 w-6 text-muted-foreground hover:text-primary transition-colors" />
+            </Link>
+            <Link href="https://codepen.io/Girish-Lade-the-looper" target="_blank" rel="noopener noreferrer">
+              <Codepen className="h-6 w-6 text-muted-foreground hover:text-primary transition-colors" />
+            </Link>
+            <Link href="mailto:girishlade111@gmail.com">
+              <Mail className="h-6 w-6 text-muted-foreground hover:text-primary transition-colors" />
+            </Link>
+          </div>
+        </SidebarFooter>
       </Sidebar>
       <SidebarInset>
-        <header className="sticky top-0 z-10 flex h-14 items-center gap-4 border-b bg-background/80 px-4 backdrop-blur-sm sm:h-16 md:px-6 md:hidden">
+        <header className="sticky top-0 z-10 flex h-14 items-center gap-4 border-b bg-background/80 px-4 backdrop-blur-sm sm:h-16 md:hidden">
           <div className="flex items-center gap-2">
             <SidebarTrigger />
             <Link href="/" className="flex items-center gap-2 font-bold">
